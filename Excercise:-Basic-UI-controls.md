@@ -1,11 +1,13 @@
-# Exercise for week 35
+# Harjoitukset viikolle 36
 
-## Files
-[Link to the files](https://github.com/Gitvalt/androidDevelopment/tree/master/VeryFirstApp)
+## Tiedostot
+[Basic UI Controls](https://github.com/Gitvalt/androidDevelopment/tree/master/BasicUIControls)<br/>
+[Basic UI Controls 2](https://github.com/Gitvalt/androidDevelopment/tree/master/BasicUiControls2)<br/>
+
 
 ## Screenshots
 
-## Basic UI controls
+### Basic UI controls
 Radiobutton group working:<br/>
 <img src="https://github.com/Gitvalt/androidDevelopment/blob/master/Media/BasicUIControls_1.png" width="250px" height="400px" alt="autocorrect"/>
 
