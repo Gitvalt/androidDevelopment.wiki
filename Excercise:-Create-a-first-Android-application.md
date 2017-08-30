@@ -1,1 +1,15 @@
-filler
+# Exercise for week 35
+
+## Files
+[Link to the files](https://github.com/Gitvalt/androidDevelopment/tree/master/VeryFirstApp)
+
+## Screenshots
+
+## Suomen kielellä
+Pystysuora näkymä:<br/>
+<img src="https://github.com/Gitvalt/androidDevelopment/blob/master/Media/VeryFirstApp_1.png" width="250px" height="400px"/>
+
+Vaakasuora näkymä:<br/>
+<img src="https://github.com/Gitvalt/androidDevelopment/blob/master/Media/VeryFirstApp_4.png" width="250px" height="400px"/>
+
+<hr>
