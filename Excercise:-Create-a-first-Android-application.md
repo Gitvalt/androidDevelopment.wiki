@@ -1,6 +1,6 @@
-# Exercise for week 35
+# Harjoitukset viikolle 35
 
-## Files
+## Tiedostot
 [Linkit tiedostoihin](https://github.com/Gitvalt/androidDevelopment/tree/master/VeryFirstApp)
 
 ## Kuvankaappaukset
