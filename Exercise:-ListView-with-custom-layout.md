@@ -5,8 +5,4 @@
 
 ## Kuvankaappaukset
 
-### Sijainnin määrittäminen
-<img src="https://github.com/Gitvalt/androidDevelopment/blob/master/Media/openMapApp_1.png" width="250px" height="400px"/>
-
-### Karttanäkymä 
-<img src="https://github.com/Gitvalt/androidDevelopment/blob/master/Media/OpenMapApp_2.png" width="250px" height="400px"/>
+<video src="https://github.com/Gitvalt/androidDevelopment/blob/master/Screenshots/test.gif.mp4" width="320" height="200" controls preload></video>
