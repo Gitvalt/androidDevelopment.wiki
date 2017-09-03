@@ -1,1 +1,8 @@
-Welcome to the androidDevelopment wiki!
+Tämä wiki on JAMK:in "Android Application Development" kurssin tehtävien palautusta varten.
+
+| Viikko | Linkki sivulle |
+| ------ | ------ |  
+| 35 | [Create a First Android Application](https://github.com/Gitvalt/androidDevelopment/wiki/Excercise:-Create-a-first-Android-application) |
+| 36 | [Basic UI Controls](https://github.com/Gitvalt/androidDevelopment/wiki/Excercise:-Basic-UI-controls) |
+| 36 | [Launch a Map with Impliment](https://github.com/Gitvalt/androidDevelopment/wiki/Excercise:-Launch-a-Map-with-Implicit-Intent) |
+| 36 | [ListView with custom layout](https://github.com/Gitvalt/androidDevelopment/wiki/Exercise:-ListView-with-custom-layout) |
