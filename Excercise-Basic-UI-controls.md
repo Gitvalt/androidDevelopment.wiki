@@ -9,16 +9,16 @@
 
 ### Basic UI controls
 Radiobutton ryhmä toimii:<br/>
-<img src="https://github.com/Gitvalt/androidDevelopment/blob/master/Media/BasicUIControls_1.png" width="250px" height="400px"/>
+<img src="https://github.com/Gitvalt/androidDevelopment/blob/master/Screenshots/BasicUIControls/BasicUIControls_1.png" width="250px" height="400px"/>
 
 <hr>
 
 ### Basic UI controls 2
 Autocorrecting kentän toimivuuden testausta:<br/>
-<img src="https://github.com/Gitvalt/androidDevelopment/blob/master/Media/BasicUIControls2_1.png" width="250px" height="400px"/>
+<img src="https://github.com/Gitvalt/androidDevelopment/blob/master/Screenshots/BasicUIControls/BasicUIControls2_1.png" width="250px" height="400px"/>
 
 <br/>
 
 Salasanan Editview kentän toimivuus:<br/>
-<img src="https://github.com/Gitvalt/androidDevelopment/blob/master/Media/BasicUIControls2_2.png" width="250px" height="400px"/>
+<img src="https://github.com/Gitvalt/androidDevelopment/blob/master/Screenshots/BasicUIControls/BasicUIControls2_2.png" width="250px" height="400px"/>
 
