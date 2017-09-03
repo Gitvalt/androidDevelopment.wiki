@@ -5,7 +5,7 @@
 
 ## Kuvankaappaukset
 
-## Suomen kielellä
+### Suomen kielellä
 Pystysuora näkymä:<br/>
 <img src="https://github.com/Gitvalt/androidDevelopment/blob/master/Media/VeryFirstApp_1.png" width="250px" height="400px"/>
 
@@ -14,7 +14,7 @@ Vaakasuora näkymä:<br/>
 
 <hr>
 
-## Englanniksi
+### Englanniksi
 Pystysuora näkymä:<br/>
 <img src="https://github.com/Gitvalt/androidDevelopment/blob/master/Media/VeryFirstApp_2.png" width="250px" height="400px"/>
 

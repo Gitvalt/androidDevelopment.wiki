@@ -8,17 +8,17 @@
 ## Kuvankaappaukset
 
 ### Basic UI controls
-Radiobutton group working:<br/>
+Radiobutton ryhmä toimii:<br/>
 <img src="https://github.com/Gitvalt/androidDevelopment/blob/master/Media/BasicUIControls_1.png" width="250px" height="400px"/>
 
 <hr>
 
 ### Basic UI controls 2
-Showing autocorrect in action:<br/>
+Autocorrecting kentän toimivuuden testausta:<br/>
 <img src="https://github.com/Gitvalt/androidDevelopment/blob/master/Media/BasicUIControls2_1.png" width="250px" height="400px"/>
 
 <br/>
 
-Password Editview:<br/>
+Salasanan Editview kentän toimivuus:<br/>
 <img src="https://github.com/Gitvalt/androidDevelopment/blob/master/Media/BasicUIControls2_2.png" width="250px" height="400px"/>
 
