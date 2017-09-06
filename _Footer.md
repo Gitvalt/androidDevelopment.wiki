@@ -1,1 +1,1 @@
-this is a test
+Valtteri Seuranen, K1967
