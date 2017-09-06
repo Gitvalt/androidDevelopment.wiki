@@ -7,4 +7,7 @@ Tämä wiki on JAMK:in "Android Application Development" kurssin tehtävien pala
 | 36 | [Launch a Map with Impliment](https://github.com/Gitvalt/androidDevelopment/wiki/Excercise-Launch-a-Map-with-Implicit-Intent) |
 | 36 | [ListView with custom layout](https://github.com/Gitvalt/androidDevelopment/wiki/Exercise-ListView-with-custom-layout) |
 | 37 | [Notification, Dialog and Toast](https://github.com/Gitvalt/androidDevelopment/wiki/Excercise-Toast-Dialogs-and-Notification) |
+| 38 | [Load and show image from Internet]() |
+| 38 | [Play mp3 file from SD-card]() |
+
 
