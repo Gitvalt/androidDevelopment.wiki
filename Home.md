@@ -9,5 +9,11 @@ Tämä wiki on JAMK:in "Android Application Development" kurssin tehtävien pala
 | 37 | [Notification, Dialog and Toast](https://github.com/Gitvalt/androidDevelopment/wiki/Excercise-Toast-Dialogs-and-Notification) |
 | 38 | [Load and show image from Internet]() |
 | 38 | [Play mp3 file from SD-card]() |
+| 39 | [Saving and Restoring Activity State]() |
+| 39 | [Shopping List SQL-app]() |
+| 40 | [Loading JSON-data and displaying google map markers]() |
+
+
+
 
 
