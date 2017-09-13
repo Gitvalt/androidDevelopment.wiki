@@ -5,4 +5,11 @@
 
 ## Kuvankaappaukset
 
+### Ensimmäinen kuva
+<img src="https://github.com/Gitvalt/androidDevelopment/blob/master/Screenshots/LoadingImageApp/FirstView.png" width="250px" height="400px"/>
 
+### Toinen kuva
+<img src="https://github.com/Gitvalt/androidDevelopment/blob/master/Screenshots/LoadingImageApp/SecondView.png" width="250px" height="400px"/>
+
+### Kolmaskuva
+<img src="https://github.com/Gitvalt/androidDevelopment/blob/master/Screenshots/LoadingImageApp/ThirdView.png" width="250px" height="400px"/>

@@ -7,10 +7,10 @@ Tämä wiki on JAMK:in "Android Application Development" kurssin tehtävien pala
 | 36 | [Launch a Map with Impliment](https://github.com/Gitvalt/androidDevelopment/wiki/Excercise-Launch-a-Map-with-Implicit-Intent) |
 | 36 | [ListView with custom layout](https://github.com/Gitvalt/androidDevelopment/wiki/Exercise-ListView-with-custom-layout) |
 | 37 | [Notification, Dialog and Toast](https://github.com/Gitvalt/androidDevelopment/wiki/Excercise-Toast-Dialogs-and-Notification) |
-| 38 | [Load and show image from Internet]() |
-| 38 | [Play mp3 file from SD-card]() |
-| 39 | [Saving and Restoring Activity State]() |
-| 39 | [Shopping List SQL-app]() |
+| 38 | [Load and show image from Internet](https://github.com/Gitvalt/androidDevelopment/wiki/Exercise-Image-Loading-From-Internet) |
+| 38 | [Play mp3 file from SD-card](https://github.com/Gitvalt/androidDevelopment/wiki/Exercise-Play-MP3-File) |
+| 39 | [Saving and Restoring Activity State](https://github.com/Gitvalt/androidDevelopment/wiki/Exercise-Saving-And-Restoring-State) |
+| 39 | [Shopping List SQL-app](https://github.com/Gitvalt/androidDevelopment/wiki/Exercise-ShoppingList-SQL) |
 | 40 | [Loading JSON-data and displaying google map markers]() |
 
 
