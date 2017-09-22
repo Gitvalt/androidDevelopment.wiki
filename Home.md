@@ -9,8 +9,8 @@ Tämä wiki on JAMK:in "Android Application Development" kurssin tehtävien pala
 | 37 | [Notification, Dialog and Toast](https://github.com/Gitvalt/androidDevelopment/wiki/Excercise-Toast-Dialogs-and-Notification) |
 | 38 | [Load and show image from Internet](https://github.com/Gitvalt/androidDevelopment/wiki/Exercise-Image-Loading-From-Internet) |
 | 38 | [Play mp3 file from SD-card](https://github.com/Gitvalt/androidDevelopment/wiki/Exercise-Play-MP3-File) |
-| 38 | [Using Glide to load images](https://github.com/Gitvalt/androidDevelopment/tree/master/GlideApplication) |
-| 38 | [Using Youtube player API](https://github.com/Gitvalt/androidDevelopment/tree/master/YoutubeAPI) |
+| 38 | [Using Glide to load images](https://github.com/Gitvalt/androidDevelopment/wiki/Exercise-Glide-Loading.md) |
+| 38 | [Using Youtube player API](https://github.com/Gitvalt/androidDevelopment/wiki/Exercise-Youtube-API.md) |
 | 39 | [Saving and Restoring Activity State](https://github.com/Gitvalt/androidDevelopment/wiki/Exercise-Saving-And-Restoring-State) |
 | 39 | [Shopping List SQL-app](https://github.com/Gitvalt/androidDevelopment/wiki/Exercise-ShoppingList-SQL) |
 | 40 | [Loading JSON-data and displaying google map markers]() |
