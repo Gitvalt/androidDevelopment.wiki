@@ -13,4 +13,7 @@ Tämä wiki on JAMK:in "Android Application Development" kurssin tehtävien pala
 | 38 | [Using Youtube player API](https://github.com/Gitvalt/androidDevelopment/wiki/Exercise-Youtube-API) |
 | 39 | [Saving and Restoring Activity State](https://github.com/Gitvalt/androidDevelopment/wiki/Exercise-Saving-And-Restoring-State) |
 | 39 | [Shopping List SQL-app](https://github.com/Gitvalt/androidDevelopment/wiki/Exercise-ShoppingList-SQL) |
-| 40 | [Loading JSON-data and displaying google map markers]() |
+| 40 | [Loading JSON-data and displaying google map markers and directions API](https://github.com/Gitvalt/androidDevelopment/wiki/Exercise-Load-JSON) |
+| 41 | [SGKY Gold Course application]() |
+| 41 | [GolfCourseApplication]() |
+
