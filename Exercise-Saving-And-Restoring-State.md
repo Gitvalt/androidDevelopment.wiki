@@ -14,7 +14,7 @@
 <br/>
 
 ### Käännetään näyttö
-<img src="https://github.com/Gitvalt/androidDevelopment/blob/master/Screenshots/SavingActivityState/turningPhone.png" width="650px" height="250px"/>
+<img src="https://github.com/Gitvalt/androidDevelopment/blob/master/Screenshots/SavingActivityState/turningPhone.png" width="650px" height="350px"/>
 <br/>
 
 <br/>
