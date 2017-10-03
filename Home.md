@@ -16,3 +16,6 @@ Tämä wiki on JAMK:in "Android Application Development" kurssin tehtävien pala
 | 40 | [Loading JSON-data and displaying google map markers and directions API](https://github.com/Gitvalt/androidDevelopment/wiki/Exercise-Load-JSON) |
 | 41 | [SGKY Gold Course application](https://github.com/Gitvalt/androidDevelopment/wiki/Exercise-SGKY-Golf-Course) |
 | 41 | [GolfCourseApplication](https://github.com/Gitvalt/androidDevelopment/wiki/Exercise-Golf-Course-Wish-List) |
+
+
+# [Android Development Research Assigment: Bluetooth]()
